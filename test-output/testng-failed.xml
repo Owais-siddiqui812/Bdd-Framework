@@ -7,8 +7,8 @@
       <class name="runners.TestRunner">
         <methods>
           <include name="setUpClass"/>
-          <include name="runScenario" invocation-numbers="3"/>
           <include name="tearDownClass"/>
+          <include name="runScenario" invocation-numbers="0 3"/>
         </methods>
       </class> <!-- runners.TestRunner -->
     </classes>
@@ -19,10 +19,22 @@
       <class name="runners.TestRunner">
         <methods>
           <include name="setUpClass"/>
-          <include name="runScenario" invocation-numbers="3 4"/>
           <include name="tearDownClass"/>
+          <include name="runScenario" invocation-numbers="3"/>
         </methods>
       </class> <!-- runners.TestRunner -->
     </classes>
   </test> <!-- Firefox(failed) -->
+  <test thread-count="3" parallel="tests" name="Chrome(failed)">
+    <parameter name="browser" value="chrome"/>
+    <classes>
+      <class name="runners.TestRunner">
+        <methods>
+          <include name="setUpClass"/>
+          <include name="tearDownClass"/>
+          <include name="runScenario" invocation-numbers="3"/>
+        </methods>
+      </class> <!-- runners.TestRunner -->
+    </classes>
+  </test> <!-- Chrome(failed) -->
 </suite> <!-- Failed suite [BDD Suite] -->
